@@ -113,6 +113,7 @@ async function startApp(){
  .select("*").eq("owner_id",currentUser.id).limit(1);
 
  if(error){alert(error.message);return;}
+ alert("Schools data: " + JSON.stringify(data));
 
  if(data.length){
    currentSchool=data[0];
