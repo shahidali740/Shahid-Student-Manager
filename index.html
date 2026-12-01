@@ -137,6 +137,7 @@ async function createSchool(){
  }).select().single();
 
  if(error){alert(error.message);return;}
+ alert("Schools data: " + JSON.stringify(data));
  currentSchool=data;
  document.getElementById("schoolBox").classList.add("hidden");
  document.getElementById("welcome").innerText=name;
